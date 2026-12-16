@@ -1,4 +1,4 @@
-![Hi, I’m Jiawen. I build AI agents and backend systems.](./assets/campus.png)
+![A cat watching the sunset over rolling hills](./assets/hills.svg)
 
 I'm a master's student in Software Engineering at **East China Normal University**. I build tools for research labs and study how software tests evolve as code changes.
 

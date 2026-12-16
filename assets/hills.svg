@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="156" viewBox="0 0 1200 156">
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="156" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="#f9f3e8" d="M0 0H1200V156H0z"/>
+    <circle fill="#ffb575" cx="738" cy="79" r="44"/>
+    <path fill="#d5e4df" d="M0 77Q83 38 163 56C252 76 301 115 421 76S575 42 677 80S827 99 922 65S1082 84 1200 47V156H0Z"/>
+    <path fill="#a2c8c5" d="M0 94C129 101 198 51 285 72C417 104 457 115 572 92S739 120 869 86S1012 30 1200 84V156H0Z"/>
+    <path fill="#64969e" d="M0 66C123 56 192 123 322 108S479 83 629 122S869 103 1009 91S1100 93 1200 64V156H0Z"/>
+    <path fill="#365d73" d="M0 89C135 81 257 145 445 126S700 174 924 113Q1071 74 1200 97V156H0Z"/>
+    <g fill="none" stroke="#39586b" stroke-linecap="round" stroke-width="2.6">
+      <path d="M295 35q8-2 14 6q4-9 13-10M338 51q6-1 10 4q4-6 10-7M365 26q5 0 8 4q4-5 9-5"/>
+    </g>
+    <g fill="#203e52">
+      <path d="M0 129Q86 117 198 140T481 156H0ZM764 156C890 140 967 107 1040 107Q1115 107 1200 115V156Z"/>
+      <path d="M999 112Q996 99 1005 87Q1000 83 1002 76L1002 66L1010 72Q1015 70 1020 72L1027 65L1027 79Q1027 85 1022 88Q1033 102 1029 111Z"/>
+      <path d="M1022 108Q1041 110 1047 102T1061 99" fill="none" stroke="#203e52" stroke-width="5.5" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
