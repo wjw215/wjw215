@@ -20,6 +20,5 @@ I'm exploring this question in Java projects by tracing how changes in productio
 
 ## Other projects
 
-- **Globex** — I built a shopping assistant backend that stores offers in SQLite and sends the agent short summaries.
 - **[ImageProcess](https://github.com/wjw215/ImageProcess-main)** — An interactive image processing and segmentation app built with Vue and Django.
 - **[myFLWorkSpace](https://github.com/wjw215/myFLWorkSpace)** — Python experiments based on [FedMut](https://ojs.aaai.org/index.php/AAAI/article/view/29146), a federated learning method by Hu et al.
